@@ -2220,3 +2220,35 @@ body {
     -webkit-text-fill-color: #0F172A;
     color: #0F172A;
 }
+
+/* HEADER VISIBILITY FIX */
+.site-header {
+    background: #0B0D12 !important;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12) !important;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.18) !important;
+}
+
+/* Dealership name and navigation text */
+.site-header .brand-fallback strong,
+.site-header .brand-fallback small,
+.site-header .nav-link {
+    color: #FFFFFF !important;
+}
+
+/* Navigation hover and arrow accent */
+.site-header .nav-link:hover,
+.site-header .nav-arrow {
+    color: #B45309 !important;
+}
+
+/* Logo visibility */
+.site-header .brand-logo {
+    mix-blend-mode: screen;
+}
+
+/* Preview badge */
+.site-header .preview-badge {
+    color: #FFFFFF !important;
+    background: rgba(255, 255, 255, 0.06) !important;
+    border-color: rgba(255, 255, 255, 0.22) !important;
+}
