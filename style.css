@@ -2181,3 +2181,42 @@ body {
 .card-image-wrap .text-white {
     color: #FFFFFF !important;
 }
+
+
+/* =========================================================
+   FINAL CONTRAST FIXES
+   Only the header and main hero headline are changed here.
+   ========================================================= */
+
+/* Dark obsidian navigation header with crisp white branding */
+.site-header {
+    background: #0B0D12;
+    border-bottom-color: rgba(255,255,255,0.12);
+    box-shadow: 0 4px 18px rgba(0,0,0,0.18);
+}
+
+.site-header .brand-fallback strong,
+.site-header .brand-fallback small,
+.site-header .nav-link,
+.site-header .preview-badge {
+    color: #FFFFFF;
+}
+
+.site-header .nav-link:hover,
+.site-header .nav-arrow {
+    color: #B45309;
+}
+
+.site-header .preview-badge {
+    background: rgba(255,255,255,0.06);
+    border-color: rgba(255,255,255,0.22);
+}
+
+/* Solid charcoal-obsidian hero headline */
+.hero-headline {
+    background: none;
+    -webkit-background-clip: initial;
+    background-clip: initial;
+    -webkit-text-fill-color: #0F172A;
+    color: #0F172A;
+}
