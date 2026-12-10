@@ -2253,3 +2253,37 @@ body {
     background: rgba(255, 255, 255, 0.06) !important;
     border-color: rgba(255, 255, 255, 0.22) !important;
 }
+
+/* =========================================================
+   MAIN HEADING VISIBILITY FIX
+   ========================================================= */
+
+/* "Performance is more than what you drive." */
+.hero-headline {
+    color: #0F172A !important;
+    -webkit-text-fill-color: #0F172A !important;
+    background: none !important;
+    -webkit-background-clip: initial !important;
+    background-clip: initial !important;
+    font-weight: 800 !important;
+    text-shadow: 0 1px 1px rgba(15, 23, 42, 0.08);
+}
+
+/* "Explore the Showroom." */
+.showroom-heading h2 {
+    color: #0F172A !important;
+    font-weight: 800 !important;
+    text-shadow: 0 1px 1px rgba(15, 23, 42, 0.06);
+}
+
+/* "Curated Performance. Effortless Ownership." */
+.brand-statement h2 {
+    color: #0F172A !important;
+    font-weight: 800 !important;
+    text-shadow: 0 1px 1px rgba(15, 23, 42, 0.06);
+}
+
+.brand-statement h2 span {
+    color: #334155 !important;
+    font-weight: 700 !important;
+}
